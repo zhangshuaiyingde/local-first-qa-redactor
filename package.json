@@ -1,0 +1,26 @@
+{
+  "name": "local-first-qa-redactor",
+  "version": "1.0.0",
+  "description": "Zero-dependency local-first PII, JWT, Bearer token, SQL query, and HAR file sanitizer for safe QA bug reports (Jira, GitHub Issues, Linear).",
+  "type": "module",
+  "main": "./src/redactor.js",
+  "bin": {
+    "qa-redact": "./bin/qa-redact.js"
+  },
+  "scripts": {
+    "test": "node ./bin/qa-redact.js --selftest"
+  },
+  "keywords": [
+    "qa",
+    "redactor",
+    "pii-masking",
+    "har-sanitizer",
+    "jwt-redactor",
+    "playwright",
+    "bug-reporting",
+    "local-first",
+    "devtools"
+  ],
+  "homepage": "https://bugsnapqa.vip",
+  "license": "MIT"
+}
