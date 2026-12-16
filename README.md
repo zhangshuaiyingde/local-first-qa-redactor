@@ -13,7 +13,7 @@ If you prefer an instant offline browser UI without installing a CLI, all **14 l
 
 | Category | Free Local-First Web Utility |
 | :--- | :--- |
-| **Network & HAR** | [HAR File Viewer & Sanitizer](https://bugsnapqa.vip/tools/har-viewer.html) · [HTTP Status & CORS Debugger](https://bugsnapqa.vip/tools/http-cors-debugger.html) |
+| **Playwright & Network HAR** | [Playwright HAR File Sanitizer (`routeFromHAR` Safe)](https://bugsnapqa.vip/tools/playwright-har-sanitizer.html) · [HAR File Viewer & Sanitizer](https://bugsnapqa.vip/tools/har-viewer.html) · [HTTP Status & CORS Debugger](https://bugsnapqa.vip/tools/http-cors-debugger.html) |
 | **Auth & Tokens** | [Local JWT Decoder & Token Redactor](https://bugsnapqa.vip/tools/jwt-decoder.html) · [URL, OAuth Query & Base64 Inspector](https://bugsnapqa.vip/tools/url-query-decoder.html) |
 | **Logs & PII** | [Console Log & API Key Redactor](https://bugsnapqa.vip/tools/log-redactor.html) · [Regex Tester & Stack Trace PII Masker](https://bugsnapqa.vip/tools/regex-log-tester.html) |
 | **API & Test Repro** | [cURL to Playwright / Fetch / Python Converter](https://bugsnapqa.vip/tools/curl-converter.html) · [Semantic JSON Diff & Payload Compare](https://bugsnapqa.vip/tools/json-diff.html) |
